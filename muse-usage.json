@@ -1,9 +1,9 @@
 {
-  "weekly_used_percent": 96,
-  "weekly_remaining_percent": 4,
+  "weekly_used_percent": 97,
+  "weekly_remaining_percent": 3,
   "reset_at": "2026-12-04T04:57:00+02:00",
   "days_until_reset": 3,
-  "updated_at": "2026-12-01T08:27:21+02:00",
+  "updated_at": "2026-12-01T08:42:20+02:00",
   "additional_tokens_used_percent": 0,
   "additional_tokens_left": "31B",
   "plan": "free"
